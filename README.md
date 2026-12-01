@@ -61,3 +61,5 @@ When writing a post, there are 3 options you can add to the header.
 
 Like it? [Tell me](http://twitter.com/muanchiou).<br/>
 Question? [Use GitHub Issues](https://github.com/muan/scribble/issues).
+
+Last update: 2026-12-01
